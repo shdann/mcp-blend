@@ -1,0 +1,34 @@
+{
+  "component_info": {
+    "type": "sensor",
+    "variant": "auto",
+    "part_number": "VF-SEN-AUTO-001",
+    "description": "VeFrank Sensor"
+  },
+  "shape_info": {
+    "base_shape": "cylindrical",
+    "diameter_mm": 55.0,
+    "length_mm": 82.5,
+    "features": [
+      "threaded_body",
+      "connector",
+      "sensing_tip"
+    ]
+  },
+  "electrical_specs": {
+    "voltage_rating": 12.0,
+    "current_rating": 1.0,
+    "power_rating": 12.0
+  },
+  "learned_from": {
+    "example_count": 0,
+    "vehicle_sources": []
+  },
+  "asset_info": {
+    "created_by": "VeFrank Dynamic Asset Generator",
+    "created_date": "2025-08-21 06:59:35",
+    "generation_method": "dynamic_inference",
+    "scale": "1:1 (millimeters)"
+  },
+  "simulation_ready": true
+}

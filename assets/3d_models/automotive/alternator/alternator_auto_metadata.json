@@ -1,0 +1,35 @@
+{
+  "component_info": {
+    "type": "alternator",
+    "variant": "auto",
+    "part_number": "VF-ALT-AUTO-001",
+    "description": "VeFrank Alternator"
+  },
+  "shape_info": {
+    "base_shape": "cylindrical",
+    "diameter_mm": 55.0,
+    "length_mm": 82.5,
+    "features": [
+      "cooling_fins",
+      "pulley",
+      "mounting_brackets",
+      "terminals"
+    ]
+  },
+  "electrical_specs": {
+    "voltage_rating": 12.0,
+    "current_rating": 1.0,
+    "power_rating": 12.0
+  },
+  "learned_from": {
+    "example_count": 0,
+    "vehicle_sources": []
+  },
+  "asset_info": {
+    "created_by": "VeFrank Dynamic Asset Generator",
+    "created_date": "2025-08-21 06:59:34",
+    "generation_method": "dynamic_inference",
+    "scale": "1:1 (millimeters)"
+  },
+  "simulation_ready": true
+}
